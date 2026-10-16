@@ -16,6 +16,8 @@
       flake = false;
     };
 
+    millennium.url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
+
     heroic = {
       url = "github:Heroic-Games-Launcher/HeroicGamesLauncher/main";
       flake = false;

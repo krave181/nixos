@@ -78,12 +78,14 @@
    # === Browsers ===
    firefox
    vivaldi
+   #google-chrome  #needed to install extensions for millennium
    #packages.chromium-codecs-ffmpeg-extra #For vivaldi
 
    # === Media & Content ===
    asunder
    devede
    dvdplusrwtools
+   handbrake
 
    # === Development & Languages ===
    python3

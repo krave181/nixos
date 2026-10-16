@@ -65,7 +65,7 @@
        "XF86AudioMicMute"     = "exec --no-startup-id pactl set-source-mute @DEFAULT_SOURCE@ toggle && ${refresh_i3status}";
 
         # Core app shortcuts
-       "${mod}+Return" = "exec alacritty";
+       "${mod}+Return" = "exec tilix";
        "${mod}+Shift+q" = "kill";
        "${mod}+d" = "exec --no-startup-id \"rofi -modi drun,run -show drun\"";
 

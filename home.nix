@@ -9,6 +9,7 @@
 
   imports = [
    ./hosts/desktop/i3.nix
+   ./hosts/desktop/millennium.nix
   ];
 
   #Services
@@ -117,7 +118,7 @@ programs = {
      font-family = "JetBrains Mono";
      font-style = "italic";
      font-size = "14";
-     shell-integration-features = "ssh-terminfo,ssh-env";
+     #shell-integration-features = "ssh-terminfo,ssh-env";
     };
   };
 
