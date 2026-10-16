@@ -9,7 +9,6 @@
 
   imports = [
    ./hosts/desktop/i3.nix
-   ./hosts/desktop/millennium.nix
   ];
 
   #Services
@@ -33,9 +32,9 @@
   home.packages = with pkgs; [
     # Gaming
     unstable.heroic
-    steamtinkerlaunch
-    gamescope
-    mangohud
+    unstable.steamtinkerlaunch
+    unstable.gamescope
+    unstable.mangohud
 
     # Communication & Productivity
     discord
