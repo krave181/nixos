@@ -15,8 +15,9 @@
       url = "github:sonic2kk/steamtinkerlaunch/master";
       flake = false;
     };
-
-    millennium.url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
+    
+    # Steam plugin system
+    #millennium.url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
 
     heroic = {
       url = "github:Heroic-Games-Launcher/HeroicGamesLauncher/main";
