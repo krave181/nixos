@@ -37,11 +37,11 @@
     unstable.mangohud
 
     # Communication & Productivity
-    discord
+    unstable.discord
     hexchat
-    thunderbird
-    brave
-    vscodium
+    unstable.thunderbird
+    unstable.brave
+    unstable.vscodium
     calibre
     gpodder
 

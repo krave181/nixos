@@ -5,9 +5,10 @@
     enable = true;
     config = let
       # Re-declare variables for easy reuse inside the configuration
-      mod = "Mod4";
-      leftscreen = "DP-3";
-      rightscreen = "DP-2";
+     mod = "Mod4";
+     leftscreen = "DP-3";
+     middlescreen = "DP-2";
+     rightscreen = "HDMI-0";
     
      static = "1-Static";
      terms = "2-Terminals";
@@ -172,16 +173,16 @@
       # Pinning workspaces to outputs
      workspaceOutputAssign = [
        { workspace = static; output = leftscreen; }
-       { workspace = static; output = rightscreen; }
-       { workspace = chats; output = rightscreen; }
-       { workspace = games; output = rightscreen; }
-       { workspace = files; output = rightscreen; }
-       { workspace = mail; output = rightscreen; }
-       { workspace = news; output = rightscreen; }
-       { workspace = ws8; output = rightscreen; }
-       { workspace = ws9; output = rightscreen; }
+       { workspace = static; output = middlescreen; }
+       { workspace = chats; output = middlescreen; }
+       { workspace = games; output = middlescreen; }
+       { workspace = files; output = middlescreen; }
+       { workspace = mail; output = middlescreen; }
+       { workspace = news; output = middlescreen; }
+       { workspace = ws8; output = middlescreen; }
+       { workspace = ws9; output = middlescreen; }
        { workspace = ws10; output = leftscreen; }
-       { workspace = ws11; output = rightscreen; }
+       { workspace = ws11; output = middlescreen; }
      ];
    };
   

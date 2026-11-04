@@ -79,8 +79,16 @@
     extraCompatPackages = with pkgs; [ proton-ge-bin ];
   };
 
-  programs.gamemode.enable = true;
-
+  programs.gamemode = {
+    enable = true;
+    settings = { 
+      custom = {
+        start = "${pkgs.xorg.xset}/bin/xset -dpms; ${pkgs.xorg.xset}/bin/xset s off";
+        end = "${pkgs.xorg.xset}/bin/xset +dpms; ${pkgs.xorg.xset}/bin/xset s on";
+      };
+    };
+  };
+  
   # ======================
   # System-wide programs & tools
   # ======================
