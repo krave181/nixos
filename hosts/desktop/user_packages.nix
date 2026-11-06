@@ -68,6 +68,7 @@
    unstable.mangohud
    unstable.xdotool
    unstable.xwininfo
+   caffeine-ng
 
    # === Virtualization / Containers ===
    podman
