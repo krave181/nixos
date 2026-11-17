@@ -32,7 +32,7 @@ in
   # ====================
   environment.systemPackages = with pkgs; [
     # Core tools
-    git
+    unstable.git
     vim-full
     wget
     curl
@@ -56,13 +56,13 @@ in
     unstable.libxkbcommon
     ####
     rsync
-    tilix
+    unstable.tilix
     
     # Gaming / Hardware
-    gamescope
-    mangohud
-    xdotool
-    xwininfo
+    unstable.gamescope
+    unstable.mangohud
+    unstable.xdotool
+    unstable.xwininfo
 
     # Virtualization / Containers
     unstable.podman
@@ -82,6 +82,6 @@ in
   environment.pathsToLink = [ "/libexec" ];
 
   environment.sessionVariables = {
-    STEAM_EXTRA_COMPAT_TOOLS_PATHS = "/home/stevenixos/.steam/root/compatibilitytools.d";
+    lM_EXTRA_COMPAT_TOOLS_PATHS = "/home/stevenixos/.steam/root/compatibilitytools.d";
   };
 }
