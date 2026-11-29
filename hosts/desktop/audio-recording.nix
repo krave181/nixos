@@ -25,7 +25,7 @@ in
   environment.systemPackages = with pkgs; [
     audacity
     pavucontrol
-    helvum     # optional: PipeWire patchbay
+    crosspipe     # optional: PipeWire patchbay
     lame       # MP3 export for Audacity
     recordWebScript  # ← our custom launcher script
   ];
