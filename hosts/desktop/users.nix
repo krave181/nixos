@@ -38,7 +38,7 @@ in
     curl
     htop
     btop
-    gparted
+    unstable.gparted
     nfs-utils
     cifs-utils
     usbutils

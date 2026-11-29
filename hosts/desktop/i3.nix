@@ -6,8 +6,8 @@
     config = let
       # Re-declare variables for easy reuse inside the configuration
      mod = "Mod4";
-     leftscreen = "DP-4";
-     middlescreen = "DP-0";
+     leftscreen = "DP-0";
+     middlescreen = "DP-4";
      rightscreen = "HDMI-0";
     
      static = "1-Static";
