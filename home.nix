@@ -64,7 +64,7 @@
     kdePackages.okular
     kdePackages.k3b
     soundconverter
-    tartube-yt-dlp
+    #tartube-yt-dlp
     asunder
     devede
 
