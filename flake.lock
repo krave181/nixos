@@ -1,0 +1,137 @@
+{
+  "nodes": {
+    "heroic": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794846590,
+        "narHash": "sha256-JDxMBtf7x2XiJrlpwNcTtkx9OMpPxp9eukonWgU/54E=",
+        "owner": "Heroic-Games-Launcher",
+        "repo": "HeroicGamesLauncher",
+        "rev": "4b55a4cb7062bef038a2fdba1d5040aeb4727d0d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Heroic-Games-Launcher",
+        "ref": "main",
+        "repo": "HeroicGamesLauncher",
+        "type": "github"
+      }
+    },
+    "home-manager": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1779506708,
+        "narHash": "sha256-QOD/CNm196nCJRheux/URi4/HE66fthdOMqCJoPP1Y0=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "3ee51fbdac8c8bdfe1e7e1fcaba6520a563f394f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "ref": "release-25.11",
+        "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "hytale-launcher": {
+      "inputs": {
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1794870127,
+        "narHash": "sha256-rTrSZhqtD7+QlFnp8BLVp8VOeph0zdWUvHXRW/QPN2c=",
+        "owner": "JPyke3",
+        "repo": "hytale-launcher-nix",
+        "rev": "95328a09f0f882d9418d1455aa6dc54b4465e502",
+        "type": "github"
+      },
+      "original": {
+        "owner": "JPyke3",
+        "repo": "hytale-launcher-nix",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1794537146,
+        "narHash": "sha256-Wpz/7x/YWnDIBu7yj6ixe8j6fIMsidd9Y+o1PqPF3iM=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "d5cc6833999746cffdfe0598f7bc801a57b887a9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-unstable": {
+      "locked": {
+        "lastModified": 1794537146,
+        "narHash": "sha256-Wpz/7x/YWnDIBu7yj6ixe8j6fIMsidd9Y+o1PqPF3iM=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "d5cc6833999746cffdfe0598f7bc801a57b887a9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1782847189,
+        "narHash": "sha256-twXPFqFsrrY5r28Zh7Homgcp2gUMBgQ6WDS98Q/3xFI=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "b6018f87da91d19d0ab4cf979885689b469cdd41",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-25.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "heroic": "heroic",
+        "home-manager": "home-manager",
+        "hytale-launcher": "hytale-launcher",
+        "nixpkgs": "nixpkgs_2",
+        "nixpkgs-unstable": "nixpkgs-unstable",
+        "steamtinkerlaunch": "steamtinkerlaunch"
+      }
+    },
+    "steamtinkerlaunch": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1752460600,
+        "narHash": "sha256-mCcxdm8odHvTt4aP58RHY6NkaUMmMbQesUtY6dvIvOc=",
+        "owner": "sonic2kk",
+        "repo": "steamtinkerlaunch",
+        "rev": "8550ab26a712b7f5f6d0947070181446b9de61fd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "sonic2kk",
+        "ref": "master",
+        "repo": "steamtinkerlaunch",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
