@@ -14,11 +14,24 @@
     ./virtualization.nix
     ./user_packages.nix
 #    ./tools.nix
+#     ./video.nix
+  ];
+
+
+  nixpkgs.overlays = [
+    (final: prev: {
+      yt-dlp = prev.yt-dlp.override {
+        javascriptSupport = false;
+      };
+    })
   ];
 
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
-  boot.kernelPackages = pkgs.linuxPackages_6_12;   # More stable for NVIDIA
+  
+  boot.kernel.sysctl = {
+    "fs.file-max" = 20971562;
+  };
 
   # Basic system settings
   time.timeZone = "America/New_York";
@@ -38,4 +51,8 @@
   dates = "monthly";
   options = "--delete-older-than 30d";
   };
+
+ # environment.sessionVariables = {
+ # vblank_mode = "0";
+ # };
 }

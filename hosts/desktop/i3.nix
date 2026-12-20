@@ -6,9 +6,9 @@
     config = let
       # Re-declare variables for easy reuse inside the configuration
      mod = "Mod4";
-     leftscreen = "DP-0";
-     middlescreen = "DP-4";
-     rightscreen = "HDMI-0";
+     leftscreen = "DisplayPort-1";
+     middlescreen = "DisplayPort-0";
+     rightscreen = "HDMI-A-0";
     
      static = "1-Static";
      terms = "2-Terminals";
@@ -43,7 +43,7 @@
        { command = "xss-lock --transfer-sleep-lock --i3lock --nofork"; notification = false; }
        { command = "caffeinate"; notification = false; }
        { command = "nm-applet"; notification = false; }
-       { command = "xrandr --output ${leftscreen} --mode 2560x1440 --rate 59.95 --rotate left --pos 0x0 --output ${rightscreen} --mode 2560x1440 --rate 120.00 --primary --pos 1440x0"; notification = false; always = true; }
+       { command = "xrandr --output ${leftscreen} --mode 2560x1440 --rate 59.95 --rotate left --pos 0x0 --output ${middlescreen} --mode 2560x1440 --rate 120.00 --primary --pos 1440x0"; notification = false; always = true; }
       ];
 
      # Window colors

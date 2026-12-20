@@ -3,7 +3,6 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
-
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
 
     home-manager = {
@@ -15,9 +14,9 @@
       url = "github:sonic2kk/steamtinkerlaunch/master";
       flake = false;
     };
-    
-    # Steam plugin system
-    #millennium.url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
+
+    # Steam plugin system (uncomment if still used in outputs/overlays)
+    # millennium.url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
 
     heroic = {
       url = "github:Heroic-Games-Launcher/HeroicGamesLauncher/main";
@@ -25,9 +24,9 @@
     };
 
     hytale-launcher.url = "github:JPyke3/hytale-launcher-nix";
-  };
+};
 
-  outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, ... }@inputs: {
+outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, ... }@inputs: {
     nixosConfigurations.desktop = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       specialArgs = { inherit inputs; };
