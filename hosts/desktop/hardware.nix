@@ -20,3 +20,4 @@
 
   # Disable PulseAudio (using PipeWire instead)
   services.pulseaudio.enable = false;
+}
