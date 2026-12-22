@@ -76,8 +76,8 @@
     enable = true;
     settings = { 
       custom = {
-        start = "${pkgs.xorg.xset}/bin/xset -dpms; ${pkgs.xorg.xset}/bin/xset s off";
-        end = "${pkgs.xorg.xset}/bin/xset +dpms; ${pkgs.xorg.xset}/bin/xset s on";
+        start = "${pkgs.xset}/bin/xset -dpms; ${pkgs.xset}/bin/xset s off";
+        end = "${pkgs.xset}/bin/xset +dpms; ${pkgs.xset}/bin/xset s on";
       };
     };
   };
@@ -111,9 +111,9 @@
     enable = true;
     libraries = with pkgs; [
       zlib stdenv.cc.cc curl openssl libssh bzip2 libxml2
-      xorg.libXcomposite xorg.libXtst xorg.libXrandr xorg.libXext
-      xorg.libX11 xorg.libXfixes xorg.libxcb xorg.libXdamage
-      xorg.libxshmfence xorg.libXxf86vm
+      libXcomposite libXtst libXrandr libXext
+      libX11 libXfixes libxcb libXdamage
+      libxshmfence libXxf86vm
       libGL libva pipewire glib gtk2
     ];
   };
