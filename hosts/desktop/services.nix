@@ -27,13 +27,6 @@
 
     displayManager.lightdm.enable = true;
     displayManager.defaultSession = "xfce+i3";
-
-    # Optional NVIDIA environment variables
-    # sessionCommands = ''
-    #   export GBM_BACKEND=nvidia-drm
-    #   export __GLX_VENDOR_LIBRARY_NAME=nvidia
-    #   export LIBVA_DRIVER_NAME=nvidia
-    # '';
   };
 
   # ======================
@@ -73,7 +66,7 @@
   # ======================
   programs.steam = {
     enable = true;
-    gamescopeSession.enable = true;
+    gamescopeSession.enable = false;
     remotePlay.openFirewall = true;
     dedicatedServer.openFirewall = true;
     extraCompatPackages = with pkgs; [ proton-ge-bin ];

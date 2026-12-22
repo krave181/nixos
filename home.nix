@@ -17,7 +17,7 @@
   enable = true;
   vSync = true;            # helps with tearing on the 120Hz + rotated setup
   settings = {
-    backend = "xrender";       # "xrender" is the fallback if glx misbehaves
+    backend = "glx";       # "xrender" is the fallback if glx misbehaves
     blur = {
       method = "gaussian";
       size = 10;

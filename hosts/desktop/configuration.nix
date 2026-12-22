@@ -14,7 +14,7 @@
     ./virtualization.nix
     ./user_packages.nix
 #    ./tools.nix
-#     ./video.nix
+     ./video.nix
   ];
 
 
@@ -52,7 +52,5 @@
   options = "--delete-older-than 30d";
   };
 
- # environment.sessionVariables = {
- # vblank_mode = "0";
- # };
+ 
 }
